@@ -1,0 +1,6 @@
+### mono / base (beta e73e87fe)
+mono   base  MCPForUnity.Runtime      PASS  (0 errors)
+mono   base  MCPForUnity.Editor       PASS  (0 errors)
+mono   base  TestAsmdef               PASS  (0 errors)
+mono   base  MCPForUnityTests.EditMode PASS  (0 errors)
+

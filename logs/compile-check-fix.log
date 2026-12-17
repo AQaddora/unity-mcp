@@ -1,0 +1,12 @@
+OK  MCPForUnity.Runtime [win]
+--- MCPForUnity.Editor [win] : 324 sources, 211 refs ---
+OK  MCPForUnity.Editor [win]
+--- MCPForUnity.Runtime [osx] : 8 sources, 203 refs ---
+OK  MCPForUnity.Runtime [osx]
+--- MCPForUnity.Editor [osx] : 324 sources, 211 refs ---
+OK  MCPForUnity.Editor [osx]
+--- MCPForUnity.Runtime [linux] : 8 sources, 203 refs ---
+OK  MCPForUnity.Runtime [linux]
+--- MCPForUnity.Editor [linux] : 324 sources, 211 refs ---
+OK  MCPForUnity.Editor [linux]
+compile check passed for: win osx linux

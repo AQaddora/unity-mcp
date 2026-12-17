@@ -1,0 +1,5 @@
+An issue was encountered verifying workloads. For more information, run "dotnet workload update".
+Runtime: .NET 10.0.16, Environment.Version.Major = 10
+NET5_0_OR_GREATER is defined, so the fix compiles the CodeDom code out here.
+CodeDom: CompileAssemblyFromSource threw System.PlatformNotSupportedException: Operation is not supported on this platform.
+Roslyn: compiled and ran the snippet, result = 2

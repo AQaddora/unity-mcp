@@ -1,0 +1,7 @@
+### net10 / base (beta e73e87fe)
+net10  base  MCPForUnity.Runtime      PASS  (0 errors)
+net10  base  MCPForUnity.Editor       FAIL  (3 errors)
+        w/base/MCPForUnity/Editor/Tools/ExecuteCode.cs(336,43): error CS1069: The type name 'CSharpCodeProvider' could not be found in the namespace 'Microsoft.CSharp'. This type has been forwarded to assembly 'System.CodeDom, Version=0.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51' Consider adding a reference to that assembly.
+        w/base/MCPForUnity/Editor/Tools/ExecuteCode.cs(338,42): error CS1069: The type name 'CompilerParameters' could not be found in the namespace 'System.CodeDom.Compiler'. This type has been forwarded to assembly 'System.CodeDom, Version=0.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51' Consider adding a reference to that assembly.
+        w/base/MCPForUnity/Editor/Tools/ExecuteCode.cs(352,34): error CS1069: The type name 'CompilerError' could not be found in the namespace 'System.CodeDom.Compiler'. This type has been forwarded to assembly 'System.CodeDom, Version=0.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51' Consider adding a reference to that assembly.
+

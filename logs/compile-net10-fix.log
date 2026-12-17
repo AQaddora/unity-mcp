@@ -1,0 +1,6 @@
+### net10 / fix (fix 75048593)
+net10  fix   MCPForUnity.Runtime      PASS  (0 errors)
+net10  fix   MCPForUnity.Editor       PASS  (0 errors)
+net10  fix   TestAsmdef               PASS  (0 errors)
+net10  fix   MCPForUnityTests.EditMode PASS  (0 errors)
+
